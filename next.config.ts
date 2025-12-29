@@ -1,12 +1,15 @@
-import type { NextConfig } from "next";
-import bundleAnalyzer from "@next/bundle-analyzer";
+/** @type {import('next').NextConfig} */
+const repo = "testing-next-static";
 
-const withBundleAnalyzer = bundleAnalyzer({
-  enabled: process.env.ANALYZE === "true",
-});
-
-const nextConfig: NextConfig = {
+const nextConfig = {
   output: "export",
+
+  basePath: `/${repo}`,
+  assetPrefix: `/${repo}/`,
+
+  images: {
+    unoptimized: true,
+  },
 };
 
-export default withBundleAnalyzer(nextConfig);
+module.exports = nextConfig;
