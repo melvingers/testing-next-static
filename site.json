@@ -1,0 +1,261 @@
+{
+  "root": {
+    "props": {
+      "title": "Untitled Page",
+      "content": [
+        {
+          "type": "PuckHeading",
+          "props": {
+            "id": "PuckHeading-5cbd4a17-267b-4677-bd4a-9d6171ba2fee",
+            "text": "INI ADALAH H1",
+            "align": "left",
+            "color": "#000000",
+            "level": "h1",
+            "weight": "bold",
+            "transform": "none",
+            "marginBottom": 16
+          }
+        },
+        {
+          "type": "PuckParagraph",
+          "props": {
+            "id": "PuckParagraph-5fbf2bf9-faca-4b1b-8e60-4cc500278fa9",
+            "text": "Lorem ipsum dolor sit amet.",
+            "align": "left",
+            "color": "#000000",
+            "weight": "normal",
+            "transform": "none",
+            "marginBottom": 16
+          }
+        },
+        {
+          "type": "PuckButton",
+          "props": {
+            "id": "PuckButton-f4f56dd5-ea30-425e-a913-c1b69c2f2262",
+            "size": "md",
+            "label": "Get Started",
+            "target": "_self",
+            "bgColor": "#2563eb",
+            "disabled": false,
+            "iconLeft": "none",
+            "fullWidth": true,
+            "iconRight": "arrow-right",
+            "textColor": "#ffffff",
+            "hoverBgColor": "#1d4ed8"
+          }
+        },
+        {
+          "type": "PuckParagraph",
+          "props": {
+            "id": "PuckParagraph-644d14d5-dfa2-4c02-8d51-1eff105be073",
+            "text": "Lorem ipsum dolor sit amet.",
+            "align": "left",
+            "color": "#000000",
+            "weight": "normal",
+            "transform": "none",
+            "marginBottom": 16
+          }
+        },
+        {
+          "type": "PuckFloatingWhatsapp",
+          "props": {
+            "id": "PuckFloatingWhatsapp-901d6b04-8d17-4b79-a15a-5eb0b77b1190",
+            "size": 56,
+            "phone": "15551234567",
+            "bgColor": "#25D366",
+            "message": "Hello!",
+            "visible": true
+          }
+        },
+        {
+          "type": "PuckParagraph",
+          "props": {
+            "id": "PuckParagraph-eccac2f2-d45f-4e67-875d-f24731c5bc3f",
+            "text": "Lorem ipsum dolor sit amet.",
+            "align": "left",
+            "color": "#000000",
+            "weight": "normal",
+            "transform": "none",
+            "marginBottom": 16
+          }
+        },
+        {
+          "type": "PuckButton",
+          "props": {
+            "id": "PuckButton-74f83b34-1f0e-42c5-abbf-33f4f0f0f90f",
+            "size": "md",
+            "label": "Get Started",
+            "target": "_self",
+            "bgColor": "#24272e",
+            "disabled": false,
+            "iconLeft": "none",
+            "fullWidth": false,
+            "iconRight": "arrow-right",
+            "textColor": "#ffffff",
+            "hoverBgColor": "#1d4ed8"
+          }
+        },
+        {
+          "type": "PuckButton",
+          "props": {
+            "id": "PuckButton-11e2684c-3891-40d3-9e6a-067fbc1b600a",
+            "size": "md",
+            "label": "Get Started",
+            "target": "_self",
+            "bgColor": "#2563eb",
+            "disabled": false,
+            "iconLeft": "none",
+            "fullWidth": false,
+            "iconRight": "arrow-right",
+            "textColor": "#ffffff",
+            "hoverBgColor": "#1d4ed8"
+          }
+        },
+        {
+          "type": "PuckHeading",
+          "props": {
+            "id": "PuckHeading-5594ba72-fbd0-4c35-bf7f-8b8ba0b84b02",
+            "text": "Lorem ipsum",
+            "align": "left",
+            "color": "#000000",
+            "level": "h1",
+            "weight": "bold",
+            "transform": "none",
+            "marginBottom": 16
+          }
+        },
+        {
+          "type": "PuckParagraph",
+          "props": {
+            "id": "PuckParagraph-c1282d37-37e4-41d0-8e86-bef1ef8c6edf",
+            "text": "Lorem ipsum dolor sit amet.",
+            "align": "left",
+            "color": "#000000",
+            "weight": "normal",
+            "transform": "none",
+            "marginBottom": 16
+          }
+        },
+        {
+          "type": "PuckParagraph",
+          "props": {
+            "id": "PuckParagraph-e3127127-6da9-4add-8165-305bef6ae805",
+            "text": "Lorem ipsum dolor sit amet.",
+            "align": "left",
+            "color": "#000000",
+            "weight": "normal",
+            "transform": "none",
+            "marginBottom": 16
+          }
+        },
+        {
+          "type": "PuckParagraph",
+          "props": {
+            "id": "PuckParagraph-c77e1724-fa6e-4369-a173-ec2c106a4932",
+            "text": "Lorem ipsum dolor sit amet.",
+            "align": "left",
+            "color": "#000000",
+            "weight": "normal",
+            "transform": "none",
+            "marginBottom": 16
+          }
+        },
+        {
+          "type": "PuckButton",
+          "props": {
+            "id": "PuckButton-e8c5440f-8e87-4ace-a4a9-2205f7bb9849",
+            "size": "md",
+            "label": "Get Started",
+            "target": "_self",
+            "bgColor": "#2563eb",
+            "disabled": false,
+            "iconLeft": "none",
+            "fullWidth": false,
+            "iconRight": "arrow-right",
+            "textColor": "#ffffff",
+            "hoverBgColor": "#1d4ed8"
+          }
+        },
+        {
+          "type": "PuckHeading",
+          "props": {
+            "id": "PuckHeading-2e3eacfb-022c-41e8-9a8f-8c6293fa9580",
+            "text": "Lorem ipsum",
+            "align": "left",
+            "color": "#000000",
+            "level": "h1",
+            "weight": "bold",
+            "transform": "none",
+            "marginBottom": 16
+          }
+        },
+        {
+          "type": "PuckButton",
+          "props": {
+            "id": "PuckButton-cd3bb769-e22f-4648-b198-f6bd5f731207",
+            "size": "md",
+            "label": "Get Started",
+            "target": "_self",
+            "bgColor": "#2563eb",
+            "disabled": false,
+            "iconLeft": "none",
+            "fullWidth": true,
+            "iconRight": "arrow-right",
+            "textColor": "#ffffff",
+            "hoverBgColor": "#1d4ed8"
+          }
+        },
+        {
+          "type": "PuckParagraph",
+          "props": {
+            "id": "PuckParagraph-047e5043-9cce-4245-932f-25f5dc887517",
+            "text": "Lorem ipsum dolor sit amet.",
+            "align": "left",
+            "color": "#000000",
+            "weight": "normal",
+            "transform": "none",
+            "marginBottom": 16
+          }
+        },
+        {
+          "type": "PuckParagraph",
+          "props": {
+            "id": "PuckParagraph-114cef00-b1ca-47b9-9c23-2f4d874b20b0",
+            "text": "Lorem ipsum dolor sit amet.",
+            "align": "left",
+            "color": "#000000",
+            "weight": "normal",
+            "transform": "none",
+            "marginBottom": 16
+          }
+        },
+        {
+          "type": "PuckParagraph",
+          "props": {
+            "id": "PuckParagraph-95c8e1b4-ccd0-49f9-b36b-37d34c4d673f",
+            "text": "Lorem ipsum dolor sit amet.",
+            "align": "left",
+            "color": "#000000",
+            "weight": "normal",
+            "transform": "none",
+            "marginBottom": 16
+          }
+        },
+        {
+          "type": "PuckParagraph",
+          "props": {
+            "id": "PuckParagraph-caf20446-188d-492c-881a-7586422cc01c",
+            "text": "Lorem ipsum dolor sit amet.",
+            "align": "left",
+            "color": "#000000",
+            "weight": "normal",
+            "transform": "none",
+            "marginBottom": 16
+          }
+        }
+      ]
+    }
+  },
+  "zones": {},
+  "content": []
+}

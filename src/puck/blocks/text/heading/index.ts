@@ -1,0 +1,1 @@
+export { PuckHeading } from "./heading";
